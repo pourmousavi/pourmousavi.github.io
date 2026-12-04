@@ -11,6 +11,14 @@
   ],
   "news": [
     {
+      "id": "news-2026-021",
+      "date": "2026-12-05",
+      "type": "publication",
+      "title": "New paper accepted in Electric Power Systems Research comparing ReLU neural network reformulations for constraint learning in energy aggregator bidding",
+      "link": "publications.html#jpaper8-2026",
+      "featured": true
+    },
+    {
       "id": "news-2026-020",
       "date": "2026-11-26",
       "type": "publication",

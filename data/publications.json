@@ -1,6 +1,19 @@
 {
   "publications": [
     {
+      "id": "jpaper8-2026",
+      "type": "journal",
+      "title": "Comparative evaluation of ReLU neural network reformulations for optimisation with constraint learning in energy aggregator bidding",
+      "authors": "Yogesh Pipada Sunil Kumar and S. Ali Pourmousavi and Jon A.R. Liisberg and Julian Lemos-Vinasco",
+      "journal": "Electric Power Systems Research",
+      "status": "Accepted for publication",
+      "year": 2026,
+      "month": "December",
+      "url": "",
+      "pdf": "docs/JPaper8-2026.pdf",
+      "audio": "docs/JPaper8-2026.mp3"
+    },
+    {
       "id": "jpaper7-2026",
       "type": "journal",
       "title": "Stochastic bi-objective home energy management system optimisation: The trade-off between emissions and cost",
