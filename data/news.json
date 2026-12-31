@@ -11,6 +11,14 @@
   ],
   "news": [
     {
+      "id": "news-2026-022",
+      "date": "2026-12-31",
+      "type": "publication",
+      "title": "New paper accepted in IEEE Transactions on Industry Applications proposing Flexibility Distance, a new similarity measure for energy time series",
+      "link": "publications.html#jpaper9-2026",
+      "featured": true
+    },
+    {
       "id": "news-2026-021",
       "date": "2026-12-05",
       "type": "publication",

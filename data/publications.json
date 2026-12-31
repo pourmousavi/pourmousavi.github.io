@@ -1,6 +1,19 @@
 {
   "publications": [
     {
+      "id": "jpaper9-2026",
+      "type": "journal",
+      "title": "A New Measure to Quantify the Similarity of Energy Time Series and its Pattern Mining Applications in Smart Grid",
+      "authors": "Rui Yuan and Hossein Ranjbar and S. Ali Pourmousavi and Wen L. Soong and Andrew J. Black and Jon A. R. Liisberg and Julian Lemos-Vinasco",
+      "journal": "IEEE Transactions on Industry Applications",
+      "status": "Accepted for publication",
+      "year": 2026,
+      "month": "December",
+      "url": "",
+      "pdf": "docs/JPaper9-2026.pdf",
+      "audio": "docs/JPaper9-2026.mp3"
+    },
+    {
       "id": "jpaper8-2026",
       "type": "journal",
       "title": "Comparative evaluation of ReLU neural network reformulations for optimisation with constraint learning in energy aggregator bidding",
